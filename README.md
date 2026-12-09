@@ -8,9 +8,7 @@ The semester listed next to each directory name is the semester that the slides/
 
 For some courses, I have included the course's notes written by the course staff or other course-related material because I thought those were excellent resources. I have added some of my own written notes to this too (the files whose names start with "My ") but the quality and accuracy of those is not guaranteed.
 
-## My thoughts on these courses
-
-I don't comment on required courses for Computer Science majors (with the exception of EECS 280) or courses that I never took.
+## My thoughts on some of these courses
 
 - ### Highly recommend
     - **EECS 280**
@@ -54,7 +52,7 @@ Note that links are subject to change and may no longer be accessible or valid.
     - Slides - Laura Burdick and Laura Alford's slides at https://engr101staff.github.io/engr101.org/archive/f21_site.html
 - **EECS 201** (FA23)
     - Slides - Brandon Nguyen's slides at https://www.eecs.umich.edu/courses/eecs201/fa2023/ 
-    - Note - All of the lectures for this course are pre-recorded and also on this site!
+    - Note: All of the lectures for this course are pre-recorded and also on this site!
 - **EECS 203** (WN22)
     - Slides - Kimberly Diaz's slides at course's Canvas Files
 - **EECS 280** (WN22)
@@ -62,11 +60,11 @@ Note that links are subject to change and may no longer be accessible or valid.
     - Class notes- Amir Kamil's class notes at https://eecs280staff.github.io/notes/
 - **EECS 281** (FA22)
     - Slides - Marcus Darden's slides at course's Canvas Files
-    - IA Notes - Andrew Zhou's IA Notes at https://ajzhou.gitlab.io/eecs281/notes/
-    - Note - All University of Michigan students can access lecture videos at https://eecs281staff.github.io/eecs281.org/ ! Also note that the IA Notes file is massive- around 230 MB! It is the single reason why I had to use Git LFS for this repository. Normally, I wouldn't have bothered doing all that and would've instead simply excluded it, but the material it contains is too good to not put here.
+    - IA Notes - Andrew Zhou's IA Notes at https://ajzhou.gitlab.io/eecs281/notes/ (massive file, but good material)
+    - Note: All University of Michigan students can access lecture videos at https://eecs281staff.github.io/eecs281.org/ !
 - **EECS 298 (3DTAA)** (FA25)
     - Slides (sort of) - Austin Yarger's documents at https://docs.google.com/spreadsheets/d/1leqXEIUye2A3vf-jKfkdRxm7UTlC5uq4XyTrBquI_qY/edit
-    - Note - All of the lectures for this course are uploaded to YouTube at https://www.youtube.com/@austinyarger9170 !
+    - Note: All of the lectures for this course are uploaded to YouTube at https://www.youtube.com/@austinyarger9170 !
 - **EECS 370** (WN23) 
     - Slides - Jonathan Beaumont's slides at https://drive.google.com/drive/folders/1ylbXTnGTGtJ2gscbgfE0tXns7ZncRn4b
 - **EECS 376** (WN23)
@@ -87,16 +85,18 @@ Note that links are subject to change and may no longer be accessible or valid.
     - Slides - Peter Chen's slides at https://os.eecs.umich.edu/lec/
 - **EECS 484** (FA24)
     - Slides - H. V. Jagadish and Lin Ma's slides at https://github.com/Pyh2002/EECS484/tree/master
-    - Note - These slides were by far the hardest for me to find. Shoutout to Pyh2002 for uploading them.
+    - Note: These slides were one of the hardest for me to find. Thanks to Pyh2002 for uploading them.
 - **EECS 485** (FA23)
     - Slides - Andrew DeOrio's studio slides at https://drive.google.com/drive/folders/1WlgnyPCZGJT2n32WQRu_eVC-HW7vQFmk
 - **EECS 489** (WN25)
     - Slides - Mosharaf Chowdhury's slides at https://github.com/mosharaf/eecs489
+- **EECS 491** (FA26)
+    - Slides - Brian Noble's slides at https://drive.google.com/drive/u/0/folders/1G1EUvcI65_pp2HkODEAopnWlMHvcYGGY
 - **EECS 493** (WN25)
     - Slides - Mark Ackerman and Xu Wang's slides at course's Canvas Files
 - **EECS 494** (WN25)
     - Slides (sort of) - Austin Yarger's documents at course schedule on Canvas
-    - Note - All of the lectures for this course are uploaded to YouTube at https://www.youtube.com/@austinyarger9170 !
+    - Note: All of the lectures for this course are uploaded to YouTube at https://www.youtube.com/@austinyarger9170 !
 - **EECS 496** (FA24)
     - Slides - Various lecturers' slides at course's Canvas Files
 - **EECS 498 (APSD)** (WN26)
